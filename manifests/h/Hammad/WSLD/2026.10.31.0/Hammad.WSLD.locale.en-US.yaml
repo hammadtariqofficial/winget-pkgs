@@ -8,6 +8,7 @@ PublisherUrl: https://github.com/hammadtariqofficial
 PublisherSupportUrl: https://github.com/hammadtariqofficial/wsld-releases/issues
 PackageName: Windows Suspicious Logs Detector
 PackageUrl: https://github.com/hammadtariqofficial/wsld-releases
+PrivacyUrl: https://github.com/hammadtariqofficial/wsld-releases/blob/main/PRIVACY.md
 License: Proprietary
 Copyright: Built by Hammad
 ShortDescription: Host-based Windows SOC console for event log detection and monitoring.
